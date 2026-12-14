@@ -36,7 +36,7 @@
     "test:e2e:ui": "playwright test --ui"
   },
   "dependencies": {
-    "@fontsource-variable/nunito": "^5.2.7",
+    "@fontsource-variable/nunito": "^5.3.1",
     "@fontsource-variable/playfair-display": "^5.2.8",
     "next": "16.4.6",
     "next-auth": "^4.24.13",
